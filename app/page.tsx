@@ -8,7 +8,7 @@ export default function Home() {
   const coreSectors = sectors.map((sector) => (
     <section
       key={sector.id}
-      className="bg-white rounded-2xl shadow-md p-8 flex flex-col items-center text-center transition-all duration-300 hover:shadow-xl hover:-translate-y-2 hover:bg-gradient-to-b hover:from-primary-red hover:to-secondary-blue hover:text-white"
+      className="bg-white rounded-2xl shadow-md p-8 flex flex-col items-center text-center transition-all duration-300 hover:shadow-xl hover:-translate-y-2 hover:bg-linear-to-b hover:from-primary-red hover:to-secondary-blue hover:text-white"
     >
       <>{sector.icon}</>
       <h3 className="text-lg font-bold">{sector.title}</h3>
@@ -51,8 +51,8 @@ export default function Home() {
 
           <section className="flex gap-4 md:justify-end">
             <Link
-              href={"/about"}
-              className="px-6 py-3 border-1 rounded-full border-secondary-blue hover:border-primary-red hover:bg-primary-red text-secondary-blue hover:text-white"
+              href={"/"}
+              className="px-6 py-3 border rounded-full border-secondary-blue hover:border-primary-red hover:bg-primary-red text-secondary-blue hover:text-white"
             >
               Read More
             </Link>
@@ -70,8 +70,8 @@ export default function Home() {
         </section>
         <section className="flex gap-4 md:justify-end">
           <Link
-            href={"/services"}
-            className="px-6 py-3 border-1 rounded-full border-secondary-blue hover:border-primary-red hover:bg-primary-red text-secondary-blue hover:text-white"
+            href={"/"}
+            className="px-6 py-3 border rounded-full border-secondary-blue hover:border-primary-red hover:bg-primary-red text-secondary-blue hover:text-white"
           >
             Read More
           </Link>

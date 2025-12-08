@@ -21,7 +21,7 @@ export default function Header() {
         <ul className="flex gap-5">
           <li className="uppercase md:text-xl text-lg">
             <Link
-              href={"/about"}
+              href={"/"}
               className="hover:text-primary-red text-secondary-blue font-bold"
             >
               About
@@ -29,7 +29,7 @@ export default function Header() {
           </li>
           <li className="uppercase md:text-xl text-lg">
             <Link
-              href={"/services"}
+              href={"/"}
               className="hover:text-primary-red text-secondary-blue font-bold"
             >
               Services
@@ -37,7 +37,7 @@ export default function Header() {
           </li>
           <li className="uppercase md:text-xl text-lg">
             <Link
-              href={"/contact"}
+              href={"/"}
               className="hover:text-primary-red text-secondary-blue font-bold"
             >
               Contact
